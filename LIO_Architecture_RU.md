@@ -54,7 +54,7 @@
           │                                  │
           ▼                                  ▼
  ┌────────────────────┐          ┌───────────────────────────┐
- │  IMU Preintegration │          │  Motion Compensation     │
+ │ IMU Preintegration │          │  Motion Compensation      │
  │  (накопление ΔR,   │─────────►│  (Deskew / Undistort)     │
  │   Δv, Δp)          │  поза    │  per-point коррекция      │
  └────────┬───────────┘          └─────────────┬─────────────┘

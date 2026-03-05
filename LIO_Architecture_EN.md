@@ -54,7 +54,7 @@ When a LiDAR moves with **6 degrees of freedom** (3 translations + 3 rotations),
           │                                  │
           ▼                                  ▼
  ┌────────────────────┐          ┌───────────────────────────┐
- │  IMU Preintegration │          │  Motion Compensation     │
+ │ IMU Preintegration │          │  Motion Compensation      │
  │  (accumulate ΔR,   │─────────►│  (Deskew / Undistort)     │
  │   Δv, Δp)          │  pose    │  per-point correction     │
  └────────┬───────────┘          └─────────────┬─────────────┘
